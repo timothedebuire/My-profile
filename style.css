@@ -1,0 +1,129 @@
+
+
+
+
+
+
+
+body {
+ background-color: #FFE4EF;
+ color: rgb(109, 7, 26);
+
+
+ }
+h1	{
+	font-family: "Bangers", system-ui;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 60px;
+
+ }
+h2 {
+  font-family: "Bangers", system-ui;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 30px;
+ 
+ }
+
+
+a {
+	text-decoration: none;
+	color: rgb(109, 7, 26);
+ }
+a:hover {
+	color: #1A05A2;
+ }
+
+
+p{
+  margin-bottom: 50px;
+}
+
+.container {
+  max-width: 700px;
+  width: 90%;
+  margin: 40px auto;
+
+}
+
+@media (max-width: 760px) {
+  .container {
+    width: 90%;
+  }
+}
+
+@media (max-width: 500px) {
+  .container {
+  width: 200px;
+  }
+}
+
+
+.card-white {
+  background:white;
+  padding: 60px;
+  max-width: 700px;
+  width:100%;
+  margin: 50px auto;
+  box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.1);
+  border-radius: 4px;
+ }
+
+
+.img-circle{
+  border-radius: 50%;
+  display:block;
+  width: 200px;
+  height:200px;
+  object-fit: cover;
+  margin-bottom: 40px;
+}
+
+
+
+
+.btn-blue {
+  background-color: #A59FB9;
+  padding: 15px 20px;
+  border-radius: 4px;
+  color: white;
+  font-weight: bold;
+  font-family: 'Roboto', sans serif;
+
+}
+
+
+.list-inline{
+  margin-left: 300px;
+  font-size: 29px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
